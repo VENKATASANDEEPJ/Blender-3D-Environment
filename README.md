@@ -15,7 +15,11 @@ The exported FBX model is available in this repository.
 
 ## Screenshots
 
-*Visual previews will be added soon.*
+<img width="1402" height="598" alt="image" src="https://github.com/user-attachments/assets/f36e435d-a876-4a5f-8b94-6dfd80293f3d" />
+<img width="1796" height="820" alt="image" src="https://github.com/user-attachments/assets/bdb8dc89-65b5-4a54-817d-b69aab61d605" />
+<img width="1847" height="815" alt="image" src="https://github.com/user-attachments/assets/06d3b150-c35d-41ee-b5f5-4bc34fb06cd9" />
+
+
 
 ## Author
 J. Venkata Sandeep
